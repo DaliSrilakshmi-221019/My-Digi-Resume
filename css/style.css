@@ -1,0 +1,53 @@
+/* Neon Navbar Effect */
+
+.navbar {
+    border-bottom: 2px solid #0ff;
+}
+
+.navbar-brand {
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+}
+
+.nav-link:hover {
+    color: #0ff !important;
+    text-shadow: 0 0 5px #0ff;
+}
+
+.dropdown-menu {
+    background-color: #111;
+}
+
+.dropdown-item {
+    color: #0ff;
+}
+
+.dropdown-item:hover {
+    background-color: #000;
+    color: #fff;
+}
+.corporate-btn {
+    background-color: #333;       /* Dark gray background */
+    color: #fff;                  /* White text */
+    border: 1px solid #333;       /* Matches background */
+    padding: 0.6rem 1.2rem;       /* Professional padding */
+    font-size: 16px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.corporate-btn:hover {
+    background-color: #000;       /* Darker on hover */
+    color: #fff;                  /* Keep text white */
+    transform: translateY(-2px);  /* Subtle lift effect */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* soft shadow */
+}
+.social-icon {
+    color: #333;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    color: #000;
+    transform: scale(1.2);
+}
