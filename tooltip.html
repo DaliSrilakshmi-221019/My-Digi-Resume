@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tooltip & Popover Demo</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-5">
+
+  <h2>Bootstrap Tooltip & Popover Example</h2>
+
+  <!-- 🔹 Tooltip Button -->
+  <button type="button" 
+          class="btn btn-primary me-3"
+          data-bs-toggle="tooltip"
+          data-bs-placement="top"
+          title="This is a tooltip!">
+    Hover for Tooltip
+  </button>
+
+  <!-- 🔹 Popover Button -->
+  <button type="button" 
+          class="btn btn-success"
+          data-bs-toggle="popover"
+          title="Popover Title"
+          data-bs-content="This is a popover message!">
+    Click for Popover
+  </button>
+
+  <!-- Bootstrap JS (required for tooltip & popover) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Initialize Tooltip & Popover -->
+  <script>
+    // Enable all tooltips
+    var tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    var tooltipList = [...tooltipTriggerList].map(function (el) {
+      return new bootstrap.Tooltip(el);
+    });
+
+    // Enable all popovers
+    var popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+    var popoverList = [...popoverTriggerList].map(function (el) {
+      return new bootstrap.Popover(el);
+    });
+  </script>
+
+</body>
+</html>
